@@ -1,0 +1,34 @@
+# Placeholder Secret — DO NOT commit real secrets. In production, generate
+# this via `kubectl create secret generic ekip-secrets --from-env-file=.env`
+# or a secrets manager (Sealed Secrets, External Secrets Operator, Vault).
+apiVersion: v1
+kind: Secret
+metadata:
+  name: ekip-secrets
+  namespace: ekip
+type: Opaque
+stringData:
+  JWT_SECRET: "change-me-to-a-long-random-string-in-production"
+  POSTGRES_PASSWORD: "ekip"
+  MINIO_SECRET_KEY: "ekipadmin123"
+  LLM_API_KEY: "ollama"
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ekip-config
+  namespace: ekip
+data:
+  DATABASE_URL: "postgresql+psycopg2://ekip:ekip@postgres:5432/ekip"
+  REDIS_URL: "redis://redis:6379/0"
+  QDRANT_URL: "http://qdrant:6333"
+  MINIO_ENDPOINT: "minio:9000"
+  MINIO_ACCESS_KEY: "ekipadmin"
+  MINIO_BUCKET: "ekip-documents"
+  MINIO_SECURE: "false"
+  EMBEDDING_MODEL_NAME: "BAAI/bge-small-en-v1.5"
+  EMBEDDING_DIMENSIONS: "384"
+  LLM_API_BASE: "http://ollama:11434/v1"
+  LLM_MODEL: "llama3"
+  CORS_ORIGINS: "http://localhost:3000"
+  NEXT_PUBLIC_API_URL: "http://localhost:8000"
