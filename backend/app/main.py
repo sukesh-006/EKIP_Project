@@ -8,6 +8,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from prometheus_client import Counter, Histogram, generate_latest, CONTENT_TYPE_LATEST
+from redis.exceptions import ConnectionError as RedisConnectionError
 from starlette.responses import Response
 from slowapi.errors import RateLimitExceeded
 from slowapi.middleware import SlowAPIMiddleware
@@ -49,6 +50,17 @@ app.add_middleware(SlowAPIMiddleware)
 @app.exception_handler(RateLimitExceeded)
 async def rate_limit_handler(request: Request, exc: RateLimitExceeded):
     return Response(content='{"detail":"Rate limit exceeded"}', status_code=429, media_type="application/json")
+
+
+@app.exception_handler(RedisConnectionError)
+async def redis_connection_error_handler(request: Request, exc: RedisConnectionError):
+    """Catch Redis ConnectionError before it bubbles into the rate-limit handler."""
+    logging.getLogger(__name__).warning("Redis unavailable: %s", exc)
+    return Response(
+        content='{"detail":"Service temporarily unavailable"}',
+        status_code=503,
+        media_type="application/json",
+    )
 
 
 # --- Audit logging ---

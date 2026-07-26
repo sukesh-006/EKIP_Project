@@ -8,6 +8,9 @@ agent business logic that doesn't require the ML/vector stack. Full
 integration tests against the real Docker Compose stack (Postgres/Qdrant/
 Redis/MinIO) live in tests/test_integration.py and are skipped unless
 RUN_INTEGRATION_TESTS=1 is set.
+
+The rate limiter is configured with a memory:// URI so it never tries to
+connect to a real Redis instance during unit tests.
 """
 import os
 import tempfile
@@ -16,6 +19,11 @@ _tmp_db_fd, _tmp_db_path = tempfile.mkstemp(suffix=".sqlite3")
 os.close(_tmp_db_fd)
 os.environ["DATABASE_URL"] = f"sqlite:///{_tmp_db_path}"
 os.environ.setdefault("JWT_SECRET", "test-secret")
+
+# Point the rate limiter at an in-memory backend so no Redis connection is
+# attempted.  This must happen *before* app.core.rate_limit (and therefore
+# app.main) is imported.
+os.environ["REDIS_URL"] = "memory://"
 
 import pytest  # noqa: E402
 
