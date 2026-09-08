@@ -28,7 +28,7 @@ class Settings(BaseSettings):
 
     # --- Qdrant ---
     QDRANT_URL: str = "http://localhost:6333"
-     QDRANT_API_KEY: str = ""
+    QDRANT_API_KEY: str = ""
     QDRANT_COLLECTION: str = "ekip_chunks"
 
     # --- MinIO / S3 ---
