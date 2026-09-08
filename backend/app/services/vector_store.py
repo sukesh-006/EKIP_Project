@@ -17,7 +17,7 @@ def _get_client():
     if _client is None:
         from qdrant_client import QdrantClient
 
-        _client = QdrantClient(url=settings.QDRANT_URL)
+        _client = QdrantClient(url=settings.QDRANT_URL, api_key=settings.QDRANT_API_KEY or None)
         _ensure_collection(_client)
     return _client
 
