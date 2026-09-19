@@ -13,7 +13,7 @@ class Settings(BaseSettings):
     APP_NAME: str = "EKIP - Enterprise Knowledge Intelligence Platform"
     ENV: str = "development"
     DEBUG: bool = True
-    CORS_ORIGINS: str = "http://localhost:3000"
+    CORS_ORIGINS: str = "http://localhost:3000,http://127.0.0.1:3000"
 
     # --- Auth ---
     JWT_SECRET: str = "change-me-in-production-please"

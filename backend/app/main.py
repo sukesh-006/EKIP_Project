@@ -27,20 +27,34 @@ settings = get_settings()
 async def lifespan(app: FastAPI):
     # In production, run `alembic upgrade head` instead of create_all.
     # create_all is kept here as a zero-config convenience for local/dev use.
-    Base.metadata.create_all(bind=engine)
+    try:
+        Base.metadata.create_all(bind=engine)
+    except Exception as exc:
+        logging.getLogger("ekip.startup").warning("Database initialization warning on startup: %s", exc)
     yield
 
 
 app = FastAPI(title=settings.APP_NAME, version="1.0.0", lifespan=lifespan)
 
 # --- CORS ---
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=[o.strip() for o in settings.CORS_ORIGINS.split(",")],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
+cors_origins_raw = [o.strip() for o in settings.CORS_ORIGINS.split(",") if o.strip()]
+if "*" in cors_origins_raw:
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origin_regex=r"^https?://.*",
+        allow_credentials=True,
+        allow_methods=["*"],
+        allow_headers=["*"],
+    )
+else:
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=cors_origins_raw,
+        allow_origin_regex=r"^https://.*\.vercel\.app$",
+        allow_credentials=True,
+        allow_methods=["*"],
+        allow_headers=["*"],
+    )
 
 # --- Rate limiting ---
 app.state.limiter = limiter
