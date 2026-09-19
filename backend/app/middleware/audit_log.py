@@ -17,16 +17,15 @@ settings = get_settings()
 logger = logging.getLogger("ekip.audit")
 
 # Endpoints we don't need to spam the audit log with
-_SKIP_PREFIXES = ("/docs", "/openapi.json", "/health", "/metrics")
+_SKIP_PREFIXES = ("/docs", "/openapi.json", "/health", "/metrics", "/favicon.ico")
 
 
 class AuditLogMiddleware(BaseHTTPMiddleware):
     async def dispatch(self, request: Request, call_next):
-        response = await call_next(request)
+        if request.method == "OPTIONS" or request.url.path.startswith(_SKIP_PREFIXES):
+            return await call_next(request)
 
-        path = request.url.path
-        if path.startswith(_SKIP_PREFIXES):
-            return response
+        response = await call_next(request)
 
         user_id = None
         org_id = None

@@ -36,7 +36,14 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title=settings.APP_NAME, version="1.0.0", lifespan=lifespan)
 
-# --- CORS ---
+# --- Rate limiting ---
+app.state.limiter = limiter
+app.add_middleware(SlowAPIMiddleware)
+
+# --- Audit logging ---
+app.add_middleware(AuditLogMiddleware)
+
+# --- CORS (Added last so it wraps the entire middleware stack and all errors) ---
 cors_origins_raw = [o.strip() for o in settings.CORS_ORIGINS.split(",") if o.strip()]
 if "*" in cors_origins_raw:
     app.add_middleware(
@@ -56,9 +63,9 @@ else:
         allow_headers=["*"],
     )
 
-# --- Rate limiting ---
-app.state.limiter = limiter
-app.add_middleware(SlowAPIMiddleware)
+# --- Prometheus metrics ---
+REQUEST_COUNT = Counter("ekip_http_requests_total", "Total HTTP requests", ["method", "path", "status"])
+REQUEST_LATENCY = Histogram("ekip_http_request_latency_seconds", "Request latency", ["method", "path"])
 
 
 @app.exception_handler(RateLimitExceeded)
@@ -75,14 +82,6 @@ async def redis_connection_error_handler(request: Request, exc: redis.exceptions
         status_code=503,
         media_type="application/json",
     )
-
-
-# --- Audit logging ---
-app.add_middleware(AuditLogMiddleware)
-
-# --- Prometheus metrics ---
-REQUEST_COUNT = Counter("ekip_http_requests_total", "Total HTTP requests", ["method", "path", "status"])
-REQUEST_LATENCY = Histogram("ekip_http_request_latency_seconds", "Request latency", ["method", "path"])
 
 
 @app.middleware("http")
