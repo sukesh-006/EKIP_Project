@@ -1,7 +1,7 @@
 """
 API rate limiting via slowapi (Redis-backed in production, in-memory fallback).
+When individual routes need rate limiting, decorate them with @limiter.limit("60/minute").
 """
-import logging
 from slowapi import Limiter
 from slowapi.util import get_remote_address
 

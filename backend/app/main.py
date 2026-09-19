@@ -10,7 +10,6 @@ from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from prometheus_client import Counter, Histogram, generate_latest, CONTENT_TYPE_LATEST
 from slowapi.errors import RateLimitExceeded
-from slowapi.middleware import SlowAPIMiddleware
 from starlette.responses import Response
 
 from app.api import admin, ai, auth, documents, reports, search
@@ -36,9 +35,8 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title=settings.APP_NAME, version="1.0.0", lifespan=lifespan)
 
-# --- Rate limiting ---
+# --- Rate limiting (limiter stored on app state; individual routes can use @limiter.limit()) ---
 app.state.limiter = limiter
-app.add_middleware(SlowAPIMiddleware)
 
 # --- Audit logging ---
 app.add_middleware(AuditLogMiddleware)
