@@ -22,7 +22,8 @@ _SKIP_PREFIXES = ("/docs", "/openapi.json", "/health", "/metrics", "/favicon.ico
 
 class AuditLogMiddleware(BaseHTTPMiddleware):
     async def dispatch(self, request: Request, call_next):
-        if request.method == "OPTIONS" or request.url.path.startswith(_SKIP_PREFIXES):
+        path = request.url.path
+        if request.method == "OPTIONS" or path.startswith(_SKIP_PREFIXES):
             return await call_next(request)
 
         response = await call_next(request)
