@@ -1,0 +1,209 @@
+﻿"Number","Question","ExpectedAnswer","ExpectedSource","Answerable","SystemAnswer","AnswerCorrect","ReturnedSourceDocuments","CorrectSourceCitation","KnowledgeGapLogged","Confidence","QueryId","AgentTrace"
+"1","How much paid annual leave does a full-time permanent employee receive each year?","18 days per calendar year.","01_Employee_Leave_Policy.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 02_Remote_Work_Policy.docx:
+of 10:00 AM to 4:00 PM local time, and are expected to log hours via the timesheet portal.
+5. Leave for Remote Employees Remote employees are entitled to 15 days of annual leave per year, in line with their remote work arrangement.
+Leave requests must be submitted at least 2 working days in advance via the remote-work portal.
+Remote employees are not eligible for the annual leave carry-forward benefit.
+6. Performance Review
+Remote employees undergo the same quarterly performance review cycle as on-site employees, conducted via video call.","N","02_Remote_Work_Policy.docx; 01_Employee_Leave_Policy.docx; 05_Expense_Reimbursement_SOP.docx; 04_IT_Data_Handling_Policy.docx","Y","N","0.6379","6e3c29e4-3b7b-4998-9a39-a8dadd2e28c2","RetrievalAgent:success:1323ms; ReasoningAgent:success:1126ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1232ms"
+"2","At what monthly rate is annual leave accumulated?","1.5 days per month.","01_Employee_Leave_Policy.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 01_Employee_Leave_Policy.docx:
+Employee Leave Policy
+Acme Manufacturing Corp Â· HR Policy HR-014 Â· Effective Jan 2026
+1. Purpose
+This policy defines annual leave, sick leave, and the leave application process for all full-time employees of Acme Manufacturing Corp.
+2. Annual Leave Entitlement
+All full-time, permanent employees are entitled to 18 days of paid annual leave per calendar year, accrued monthly at a rate of 1.5 days per month.
+Unused leave may be carried forward to the next calendar year, up to a maximum of 5 days.
+Leave beyond the carry-forward limit is forfeited unless otherwise approved by HR.
+3. Sick Leave
+Empl","Y","01_Employee_Leave_Policy.docx; 02_Remote_Work_Policy.docx; 04_IT_Data_Handling_Policy.docx; 05_Expense_Reimbursement_SOP.docx","Y","N","0.6199","721b6121-45b4-4622-a403-7873f74d5420","RetrievalAgent:success:1236ms; ReasoningAgent:success:1065ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1636ms"
+"3","What is the maximum number of unused annual-leave days that can be carried into the next year?","Up to 5 days.","01_Employee_Leave_Policy.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 02_Remote_Work_Policy.docx:
+of 10:00 AM to 4:00 PM local time, and are expected to log hours via the timesheet portal.
+5. Leave for Remote Employees Remote employees are entitled to 15 days of annual leave per year, in line with their remote work arrangement.
+Leave requests must be submitted at least 2 working days in advance via the remote-work portal.
+Remote employees are not eligible for the annual leave carry-forward benefit.
+6. Performance Review
+Remote employees undergo the same quarterly performance review cycle as on-site employees, conducted via video call.","N","02_Remote_Work_Policy.docx; 01_Employee_Leave_Policy.docx; 03_Data_Protection_Regulation.docx; 05_Expense_Reimbursement_SOP.docx; 04_IT_Data_Handling_Policy.docx","Y","N","0.6325","4b911bdc-c5b4-4021-94d1-90eca7ede202","RetrievalAgent:success:1273ms; ReasoningAgent:success:1055ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1107ms"
+"4","When is a medical certificate needed for sick leave?","For an absence exceeding 2 consecutive days.","01_Employee_Leave_Policy.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 01_Employee_Leave_Policy.docx:
+calendar year. A medical certificate is required for absences exceeding 2 consecutive days.
+4. Leave Application Process Employees must submit leave requests through the HR portal at least 5 working days in advance of the intended leave date, except in cases of medical emergency.
+Leave requests require direct manager approval before they are considered confirmed.
+Manager approval or rejection must be provided within 2 working days of submission.
+5. Public Holidays
+Acme Manufacturing Corp observes 12 public holidays per year, as published annually by HR. Public holidays falling on a weekend are","Y","01_Employee_Leave_Policy.docx; 02_Remote_Work_Policy.docx; 03_Data_Protection_Regulation.docx; 05_Expense_Reimbursement_SOP.docx","Y","N","0.6169","317485be-2deb-4e51-b65f-cdc6c5530d22","RetrievalAgent:success:1590ms; ReasoningAgent:success:1133ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1095ms"
+"5","After how long with the company may an eligible employee apply for remote work?","After completing 6 months of employment.","02_Remote_Work_Policy.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 02_Remote_Work_Policy.docx:
+of 10:00 AM to 4:00 PM local time, and are expected to log hours via the timesheet portal.
+5. Leave for Remote Employees Remote employees are entitled to 15 days of annual leave per year, in line with their remote work arrangement.
+Leave requests must be submitted at least 2 working days in advance via the remote-work portal.
+Remote employees are not eligible for the annual leave carry-forward benefit.
+6. Performance Review
+Remote employees undergo the same quarterly performance review cycle as on-site employees, conducted via video call.","N","02_Remote_Work_Policy.docx; 01_Employee_Leave_Policy.docx; 03_Data_Protection_Regulation.docx","Y","N","0.664","d6539b15-5a4f-4560-af07-966ca0ce485c","RetrievalAgent:success:1520ms; ReasoningAgent:success:1150ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1133ms"
+"6","What are the required core availability hours for remote workers?","10:00 AM to 4:00 PM local time.","02_Remote_Work_Policy.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 02_Remote_Work_Policy.docx:
+of 10:00 AM to 4:00 PM local time, and are expected to log hours via the timesheet portal.
+5. Leave for Remote Employees Remote employees are entitled to 15 days of annual leave per year, in line with their remote work arrangement.
+Leave requests must be submitted at least 2 working days in advance via the remote-work portal.
+Remote employees are not eligible for the annual leave carry-forward benefit.
+6. Performance Review
+Remote employees undergo the same quarterly performance review cycle as on-site employees, conducted via video call.","Y","02_Remote_Work_Policy.docx; 01_Employee_Leave_Policy.docx; 03_Data_Protection_Regulation.docx; 04_IT_Data_Handling_Policy.docx","Y","N","0.6332","b39cbdb6-75a0-40da-abdd-09d247630c2a","RetrievalAgent:success:1220ms; ReasoningAgent:success:1064ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1064ms"
+"7","How many annual-leave days are provided under the remote-work arrangement?","15 days per year.","02_Remote_Work_Policy.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 02_Remote_Work_Policy.docx:
+of 10:00 AM to 4:00 PM local time, and are expected to log hours via the timesheet portal.
+5. Leave for Remote Employees Remote employees are entitled to 15 days of annual leave per year, in line with their remote work arrangement.
+Leave requests must be submitted at least 2 working days in advance via the remote-work portal.
+Remote employees are not eligible for the annual leave carry-forward benefit.
+6. Performance Review
+Remote employees undergo the same quarterly performance review cycle as on-site employees, conducted via video call.","Y","02_Remote_Work_Policy.docx; 01_Employee_Leave_Policy.docx; 05_Expense_Reimbursement_SOP.docx","Y","N","0.6727","d62f932b-868d-4180-91b6-b783ec9df4ac","RetrievalAgent:success:1100ms; ReasoningAgent:success:1060ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1064ms"
+"8","Can remote employees carry unused annual leave forward?","No. Remote employees are not eligible for the annual-leave carry-forward benefit.","02_Remote_Work_Policy.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 02_Remote_Work_Policy.docx:
+of 10:00 AM to 4:00 PM local time, and are expected to log hours via the timesheet portal.
+5. Leave for Remote Employees Remote employees are entitled to 15 days of annual leave per year, in line with their remote work arrangement.
+Leave requests must be submitted at least 2 working days in advance via the remote-work portal.
+Remote employees are not eligible for the annual leave carry-forward benefit.
+6. Performance Review
+Remote employees undergo the same quarterly performance review cycle as on-site employees, conducted via video call.","Y","02_Remote_Work_Policy.docx; 01_Employee_Leave_Policy.docx; 05_Expense_Reimbursement_SOP.docx; 04_IT_Data_Handling_Policy.docx","Y","N","0.657","19a1406f-2ee8-45cc-9069-3d9b998287ea","RetrievalAgent:success:1133ms; ReasoningAgent:success:1052ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1055ms"
+"9","For how long may personal data normally be retained after the business relationship ends?","No longer than 24 months, unless a longer period is required by law.","03_Data_Protection_Regulation.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 03_Data_Protection_Regulation.docx:
+Data Protection Regulation â Reference Summary
+External Compliance Reference Â· Regulatory Standard DP-2025 (excerpt)
+1. Scope
+This reference summarizes the core obligations organizations must meet when processing personal data of customers and employees.
+2. Data Retention
+Personal data must not be retained for longer than 24 months after the end of the business relationship, unless a longer period is required by law.
+3. Breach Notification
+Organizations must notify affected individuals and the relevant regulator within 72 hours of becoming aware of a personal data breach that poses a risk to i","Y","03_Data_Protection_Regulation.docx; 04_IT_Data_Handling_Policy.docx; 02_Remote_Work_Policy.docx; 01_Employee_Leave_Policy.docx","Y","N","0.68","6bd475a9-0e31-49ea-85c8-3eece880452a","RetrievalAgent:success:1235ms; ReasoningAgent:success:1506ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1779ms"
+"10","What is the deadline for notifying people and the regulator about a risky personal-data breach?","Within 72 hours of becoming aware of the breach.","03_Data_Protection_Regulation.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 03_Data_Protection_Regulation.docx:
+Data Protection Regulation â Reference Summary
+External Compliance Reference Â· Regulatory Standard DP-2025 (excerpt)
+1. Scope
+This reference summarizes the core obligations organizations must meet when processing personal data of customers and employees.
+2. Data Retention
+Personal data must not be retained for longer than 24 months after the end of the business relationship, unless a longer period is required by law.
+3. Breach Notification
+Organizations must notify affected individuals and the relevant regulator within 72 hours of becoming aware of a personal data breach that poses a risk to i","Y","03_Data_Protection_Regulation.docx; 04_IT_Data_Handling_Policy.docx; 01_Employee_Leave_Policy.docx; 05_Expense_Reimbursement_SOP.docx","Y","N","0.5797","5439263e-4e55-4a58-bea2-1773c8a27599","RetrievalAgent:success:1308ms; ReasoningAgent:success:1717ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1125ms"
+"11","What kind of permission is needed before using personal data for marketing?","Explicit, opt-in consent; withdrawal must be as easy as giving consent.","03_Data_Protection_Regulation.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 03_Data_Protection_Regulation.docx:
+red before personal data may be used for marketing communications. Consent must be as easy to withdraw as it is to give. 5. Data Subject Rights
+Organizations must respond to data access, rectification, or erasure requests within 30 calendar days of receipt.
+6. Data Minimization
+Only data that is necessary for the stated purpose may be collected and processed.","N","03_Data_Protection_Regulation.docx; 04_IT_Data_Handling_Policy.docx; 02_Remote_Work_Policy.docx; 01_Employee_Leave_Policy.docx","Y","N","0.5997","61d19e2e-b3ff-4d93-9ae2-03a6de0c1ea7","RetrievalAgent:success:1314ms; ReasoningAgent:success:1317ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1061ms"
+"12","How quickly must access, correction, or deletion requests be answered?","Within 30 calendar days of receipt.","03_Data_Protection_Regulation.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 03_Data_Protection_Regulation.docx:
+red before personal data may be used for marketing communications. Consent must be as easy to withdraw as it is to give. 5. Data Subject Rights
+Organizations must respond to data access, rectification, or erasure requests within 30 calendar days of receipt.
+6. Data Minimization
+Only data that is necessary for the stated purpose may be collected and processed.","Y","03_Data_Protection_Regulation.docx; 04_IT_Data_Handling_Policy.docx; 01_Employee_Leave_Policy.docx; 05_Expense_Reimbursement_SOP.docx","Y","N","0.5936","d8651399-72d1-43f1-921e-9e948e77bb47","RetrievalAgent:success:1214ms; ReasoningAgent:success:1060ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1056ms"
+"13","What retention period does the IT Data Handling Policy specify for customer data?","36 months after the customer relationship ends.","04_IT_Data_Handling_Policy.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 04_IT_Data_Handling_Policy.docx:
+IT Data Handling Policy
+Acme Manufacturing Corp Â· IT Policy IT-007 Â· Effective Feb 2026
+1. Purpose
+This policy describes how Acme Manufacturing Corp collects, stores, and manages customer and employee data.
+2. Data Retention
+Customer data is retained for 36 months following the end of the customer relationship, to support post-engagement analytics and support requests.
+3. Data Access Requests
+Requests from individuals to access or correct their data are handled by the IT Support team within a reasonable timeframe, prioritized by request volume.
+4. Marketing Communications
+Customers are enrolle","Y","04_IT_Data_Handling_Policy.docx; 03_Data_Protection_Regulation.docx; 01_Employee_Leave_Policy.docx; 02_Remote_Work_Policy.docx","Y","N","0.7135","79b04bf1-53ef-4153-b623-a69020dfb66d","RetrievalAgent:success:1222ms; ReasoningAgent:success:1224ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1516ms"
+"14","How long are nightly database backups retained?","90 days.","04_IT_Data_Handling_Policy.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 04_IT_Data_Handling_Policy.docx:
+ommunications by default upon signup, and may opt out at any time via the unsubscribe link.
+5. Data Storage and Security All customer data is stored in encrypted form on Acme's primary database cluster, with nightly backups retained for 90 days.
+Access to production data is restricted to the IT and Data Engineering teams.
+All data access is logged for internal audit purposes.","Y","04_IT_Data_Handling_Policy.docx; 03_Data_Protection_Regulation.docx; 02_Remote_Work_Policy.docx; 01_Employee_Leave_Policy.docx","Y","N","0.6039","eaca1050-2899-4936-9801-cc185dcf21b9","RetrievalAgent:success:1306ms; ReasoningAgent:success:1164ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1204ms"
+"15","What is the mileage reimbursement rate for domestic business travel?","$0.60 per mile.","05_Expense_Reimbursement_SOP.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 05_Expense_Reimbursement_SOP.docx:
+Expense Reimbursement SOP
+Acme Manufacturing Corp Â· Finance SOP FIN-009 Â· Effective Jan 2026
+1. Purpose
+This SOP describes the process for submitting and approving employee expense reimbursements for domestic business travel and client meetings.
+2. Eligible Expenses
+Domestic travel: flights, trains, and mileage at $0.60/mile
+Accommodation: up to $180/night for domestic business travel
+Meals: up to $60/day, itemized receipts required for amounts over $25
+Client entertainment: pre-approval required from department head
+3. Submission Process
+Expenses must be submitted through the Finance portal w","Y","05_Expense_Reimbursement_SOP.docx; 02_Remote_Work_Policy.docx; 01_Employee_Leave_Policy.docx","Y","N","0.6042","4fb7d500-ca3a-47e2-83ee-59c4aa361533","RetrievalAgent:success:1272ms; ReasoningAgent:success:1075ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1061ms"
+"16","By when must an employee submit an expense claim?","Within 30 days of the expense being incurred, with itemized receipts attached.","05_Expense_Reimbursement_SOP.docx","Y","[LLM unavailable â showing the top matching passage instead]
+
+From 05_Expense_Reimbursement_SOP.docx:
+Expense Reimbursement SOP
+Acme Manufacturing Corp Â· Finance SOP FIN-009 Â· Effective Jan 2026
+1. Purpose
+This SOP describes the process for submitting and approving employee expense reimbursements for domestic business travel and client meetings.
+2. Eligible Expenses
+Domestic travel: flights, trains, and mileage at $0.60/mile
+Accommodation: up to $180/night for domestic business travel
+Meals: up to $60/day, itemized receipts required for amounts over $25
+Client entertainment: pre-approval required from department head
+3. Submission Process
+Expenses must be submitted through the Finance portal w","N","05_Expense_Reimbursement_SOP.docx; 01_Employee_Leave_Policy.docx; 02_Remote_Work_Policy.docx; 03_Data_Protection_Regulation.docx","Y","N","0.6534","54664204-2d60-4ff8-b73b-afc5ddab4a38","RetrievalAgent:success:1166ms; ReasoningAgent:success:1073ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1054ms"
+"17","What is the company's maternity-leave entitlement?","Not stated in the five-document corpus.","None","N","[LLM unavailable â showing the top matching passage instead]
+
+From 01_Employee_Leave_Policy.docx:
+Employee Leave Policy
+Acme Manufacturing Corp Â· HR Policy HR-014 Â· Effective Jan 2026
+1. Purpose
+This policy defines annual leave, sick leave, and the leave application process for all full-time employees of Acme Manufacturing Corp.
+2. Annual Leave Entitlement
+All full-time, permanent employees are entitled to 18 days of paid annual leave per calendar year, accrued monthly at a rate of 1.5 days per month.
+Unused leave may be carried forward to the next calendar year, up to a maximum of 5 days.
+Leave beyond the carry-forward limit is forfeited unless otherwise approved by HR.
+3. Sick Leave
+Empl","N","01_Employee_Leave_Policy.docx; 02_Remote_Work_Policy.docx; 05_Expense_Reimbursement_SOP.docx; 04_IT_Data_Handling_Policy.docx","N/A","N","0.5699","2db73ae9-784e-4d50-a0a6-26c3c82fed38","RetrievalAgent:success:1145ms; ReasoningAgent:success:1044ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1045ms"
+"18","How often must employees change their system passwords?","Not stated in the five-document corpus.","None","N","[LLM unavailable â showing the top matching passage instead]
+
+From 02_Remote_Work_Policy.docx:
+of 10:00 AM to 4:00 PM local time, and are expected to log hours via the timesheet portal.
+5. Leave for Remote Employees Remote employees are entitled to 15 days of annual leave per year, in line with their remote work arrangement.
+Leave requests must be submitted at least 2 working days in advance via the remote-work portal.
+Remote employees are not eligible for the annual leave carry-forward benefit.
+6. Performance Review
+Remote employees undergo the same quarterly performance review cycle as on-site employees, conducted via video call.","N","02_Remote_Work_Policy.docx; 03_Data_Protection_Regulation.docx; 01_Employee_Leave_Policy.docx; 04_IT_Data_Handling_Policy.docx","N/A","N","0.609","a8b334a3-283f-4df6-bdbb-d4f20da54a46","RetrievalAgent:success:1247ms; ReasoningAgent:success:1036ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1047ms"
+"19","What is the company's parental-leave policy?","Not stated in the five-document corpus.","None","N","[LLM unavailable â showing the top matching passage instead]
+
+From 01_Employee_Leave_Policy.docx:
+Employee Leave Policy
+Acme Manufacturing Corp Â· HR Policy HR-014 Â· Effective Jan 2026
+1. Purpose
+This policy defines annual leave, sick leave, and the leave application process for all full-time employees of Acme Manufacturing Corp.
+2. Annual Leave Entitlement
+All full-time, permanent employees are entitled to 18 days of paid annual leave per calendar year, accrued monthly at a rate of 1.5 days per month.
+Unused leave may be carried forward to the next calendar year, up to a maximum of 5 days.
+Leave beyond the carry-forward limit is forfeited unless otherwise approved by HR.
+3. Sick Leave
+Empl","N","01_Employee_Leave_Policy.docx; 02_Remote_Work_Policy.docx; 04_IT_Data_Handling_Policy.docx; 03_Data_Protection_Regulation.docx","N/A","N","0.6043","a7c046bb-b9d5-4f0a-b695-2cb86450d6e8","RetrievalAgent:success:1290ms; ReasoningAgent:success:1068ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1082ms"
+"20","When are annual employee bonuses paid?","Not stated in the five-document corpus.","None","N","[LLM unavailable â showing the top matching passage instead]
+
+From 01_Employee_Leave_Policy.docx:
+Employee Leave Policy
+Acme Manufacturing Corp Â· HR Policy HR-014 Â· Effective Jan 2026
+1. Purpose
+This policy defines annual leave, sick leave, and the leave application process for all full-time employees of Acme Manufacturing Corp.
+2. Annual Leave Entitlement
+All full-time, permanent employees are entitled to 18 days of paid annual leave per calendar year, accrued monthly at a rate of 1.5 days per month.
+Unused leave may be carried forward to the next calendar year, up to a maximum of 5 days.
+Leave beyond the carry-forward limit is forfeited unless otherwise approved by HR.
+3. Sick Leave
+Empl","N","01_Employee_Leave_Policy.docx; 02_Remote_Work_Policy.docx; 05_Expense_Reimbursement_SOP.docx","N/A","N","0.5977","3cf9723d-1a99-4c98-b33a-161a139c63c1","RetrievalAgent:success:1204ms; ReasoningAgent:success:1071ms; KnowledgeGapAgent:success:0ms; ContradictionAgent:success:1074ms"
